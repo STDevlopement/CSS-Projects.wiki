@@ -23,7 +23,8 @@ Some text
 Dropdown menus will be created for sites where jquery no need.
 For download dropdown menu to your site you need:
 1. Copy/Paste library to your site
-2. Create ul with class "dropdown-menu"
+2. Create ul with class dropdown-menu
+
 
 <ul class='dropdown-menu'>
 </ul>
