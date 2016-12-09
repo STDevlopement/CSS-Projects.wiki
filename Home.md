@@ -40,7 +40,7 @@ For download dropdown menu to your site you need:
 </li>
 </ul>
 `
-5. If you need drop Left/Right add class _dropright_ or _dropleft_
+5. If you need drop Left/Right add class **dropright** or **dropleft**
 `
 <ul class='dropdown-menu'>
 <li><a href='#'>Home</a></li>
