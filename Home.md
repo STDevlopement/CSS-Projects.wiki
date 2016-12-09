@@ -66,9 +66,7 @@ Tooltip will by created for simple tooltips.
 
 Where you need tooltip add this code
 
-`
-<input type='text' name='login'> <div><span class='tooltip' data-title='Login need for login in on site'>?</span></div>
-`
+`<input type='text' name='login'> <div><span class='tooltip' data-title='Login need for login in on site'>?</span></div>`
 
 ### Thanks for read this page
 
