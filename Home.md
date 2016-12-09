@@ -49,7 +49,7 @@ For download dropdown menu to your site you need:
 <li><a href'#'>Blog 1</a></li>
 <li><a href'#' class='menu-list'>Blog 2</a>
 <ul class='dropright'>
-<li><a href'#'>Prolog/a>
+<li><a href'#'>Prolog</a>
 </ul>
 </li>
 </ul>
